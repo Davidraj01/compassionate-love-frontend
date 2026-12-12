@@ -870,8 +870,25 @@
 
   gtag('config', 'G-DP4K7N6792');
 </script>
+    <script src="https://calvary-chatbot.onrender.com/static/embed.js" defer></script>
+<script>
+  window.addEventListener("message", function (e) {
+    if (e.origin !== "https://calvary-chatbot.onrender.com") return;
+    if (!e.data || e.data.type !== "mercy-chat") return;
 
-<script src="https://calvary-chatbot.onrender.com/static/embed.js"></script>
+    var frame = document.querySelector('iframe[title="Mercy AI chat assistant"]');
+    if (!frame) return;
+
+    if (e.data.open) {
+      frame.style.width  = "min(380px, calc(100vw - 20px))";
+      frame.style.height = "min(600px, calc(100dvh - 20px))";
+    } else {
+      frame.style.width  = "260px";
+      frame.style.height = "130px";
+    }
+  });
+</script>
+</script>
   </body>
 </html>
 
