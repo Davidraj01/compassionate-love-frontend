@@ -12,6 +12,7 @@ import { AboutPage } from '../pages/AboutPage';
 import { MinistriesPage } from '../pages/MinistriesPage';
 import { BiblePage } from '../pages/BiblePage';
 import { StudyPage } from '../pages/StudyPage';
+import { YouthPage } from '../pages/YouthPage';
 import { DevotionalPage } from '../pages/DevotionalPage';
 import { SermonsPage } from '../pages/SermonsPage';
 import { EventsPage } from '../pages/EventsPage';
@@ -57,6 +58,7 @@ export const AppRoutes = () => {
         <Route path={ROUTES.MINISTRIES} element={<MinistriesPage />} />
         <Route path={ROUTES.BIBLE} element={<BiblePage />} />
         <Route path={ROUTES.STUDY} element={<StudyPage />} />
+        <Route path={ROUTES.YOUTH} element={<YouthPage />} />
         <Route path={ROUTES.DEVOTIONAL} element={<DevotionalPage />} />
         <Route path={ROUTES.SERMONS} element={<SermonsPage />} />
         <Route path={ROUTES.EVENTS} element={<EventsPage />} />

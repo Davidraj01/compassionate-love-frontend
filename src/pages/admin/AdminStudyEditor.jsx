@@ -16,7 +16,8 @@ const STUDY_TOPICS = [
   'Faith & Discipleship',
   'Christian Living',
   'The Holy Spirit',
-  'Gospel & Salvation'
+  'Gospel & Salvation',
+  'Youth'
 ];
 
 export const AdminStudyEditor = () => {
