@@ -1,0 +1,381 @@
+{
+  "version": "1",
+  "workspaceId": "5de45ba478e9ed83",
+  "workspaceName": "compassionate-love-frontend-updated",
+  "enabled": true,
+  "updatedAt": "2026-12-17T07:33:37.481Z",
+  "detectedStack": {
+    "languages": [
+      "JavaScript/TypeScript"
+    ],
+    "frameworks": [
+      "React",
+      "Vite"
+    ],
+    "packageManager": "npm",
+    "uiLibraries": [
+      "lucide-react"
+    ],
+    "orm": [],
+    "authLibraries": [],
+    "validationLibraries": [],
+    "paymentLibraries": [],
+    "testTools": [],
+    "scripts": {
+      "compassionate-love-frontend-main/dev": "vite",
+      "compassionate-love-frontend-main/build": "vite build",
+      "compassionate-love-frontend-main/lint": "oxlint",
+      "compassionate-love-frontend-main/preview": "vite preview"
+    },
+    "importantDirs": [
+      "compassionate-love-frontend-main"
+    ],
+    "sensitiveFiles": []
+  },
+  "sections": {
+    "stack": [],
+    "packageManager": [],
+    "architectureRules": [],
+    "codingConventions": [],
+    "sensitiveFiles": [
+      {
+        "id": "7b5cae9752efdbaa",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminAboutEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminAboutEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.479Z"
+      },
+      {
+        "id": "ade6a757baa06a12",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminBibleEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminBibleEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.479Z"
+      },
+      {
+        "id": "8eb51aef97d288be",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminDashboard.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminDashboard.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.479Z"
+      },
+      {
+        "id": "407bf772c7e8ebb7",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminDevotionalEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminDevotionalEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.479Z"
+      },
+      {
+        "id": "a5c3b4fcf320939f",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminHomeEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminHomeEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.479Z"
+      },
+      {
+        "id": "b096733f8acf1f27",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminImages.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminImages.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.479Z"
+      },
+      {
+        "id": "4512a1583bd56d0a",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminMinistriesEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminMinistriesEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.480Z"
+      },
+      {
+        "id": "29326e0a170334e4",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminPageSEOEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminPageSEOEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.480Z"
+      },
+      {
+        "id": "1724ed94af4c553d",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminSEOEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminSEOEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.480Z"
+      },
+      {
+        "id": "9fef905cb8654e3d",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminSermonsEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminSermonsEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.481Z"
+      },
+      {
+        "id": "53e0396d18acd062",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminStudyEditor.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminStudyEditor.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.481Z"
+      },
+      {
+        "id": "2790aca6497309ec",
+        "text": "Admin area: compassionate-love-frontend-main/src/pages/admin/AdminVideos.jsx",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/src/pages/admin/AdminVideos.jsx"
+        },
+        "lastVerifiedAt": "2026-12-17T07:33:37.481Z"
+      }
+    ],
+    "forbiddenActions": [],
+    "allowedCommands": [
+      {
+        "id": "1555cff06f078ede",
+        "text": "npm run dev (in compassionate-love-frontend-main) -> vite",
+        "kind": "command",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/package.json"
+        },
+        "appliesTo": [
+          "compassionate-love-frontend-main"
+        ],
+        "lastVerifiedAt": "2026-12-17T07:33:37.481Z"
+      },
+      {
+        "id": "147a49cad477f133",
+        "text": "npm run build (in compassionate-love-frontend-main) -> vite build",
+        "kind": "command",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/package.json"
+        },
+        "appliesTo": [
+          "compassionate-love-frontend-main"
+        ],
+        "lastVerifiedAt": "2026-12-17T07:33:37.481Z"
+      },
+      {
+        "id": "77f3750fcd9f4cac",
+        "text": "npm run lint (in compassionate-love-frontend-main) -> oxlint",
+        "kind": "command",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "compassionate-love-frontend-main/package.json"
+        },
+        "appliesTo": [
+          "compassionate-love-frontend-main"
+        ],
+        "lastVerifiedAt": "2026-12-17T07:33:37.481Z"
+      }
+    ],
+    "businessRules": [],
+    "integrationRules": [],
+    "testingExpectations": [],
+    "agentInstructions": [],
+    "openQuestions": []
+  },
+  "packages": [
+    {
+      "path": "compassionate-love-frontend-main",
+      "name": "frontend",
+      "detectedStack": {
+        "languages": [
+          "JavaScript/TypeScript"
+        ],
+        "frameworks": [
+          "React",
+          "Vite"
+        ],
+        "packageManager": "npm",
+        "uiLibraries": [
+          "lucide-react"
+        ],
+        "orm": [],
+        "authLibraries": [],
+        "validationLibraries": [],
+        "paymentLibraries": [],
+        "testTools": [],
+        "scripts": {
+          "dev": "vite",
+          "build": "vite build",
+          "lint": "oxlint",
+          "preview": "vite preview"
+        },
+        "importantDirs": [
+          "src"
+        ],
+        "sensitiveFiles": []
+      },
+      "items": [
+        {
+          "id": "compassionate-love-frontend-main:fact:Project name: frontend",
+          "text": "Project name: frontend",
+          "kind": "fact",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "compassionate-love-frontend-main/package.json"
+          },
+          "appliesTo": [
+            "compassionate-love-frontend-main"
+          ],
+          "lastVerifiedAt": "2026-12-17T07:33:37.478Z"
+        },
+        {
+          "id": "compassionate-love-frontend-main:fact:Framework detected: React.",
+          "text": "Framework detected: React.",
+          "kind": "fact",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "compassionate-love-frontend-main/package.json"
+          },
+          "appliesTo": [
+            "compassionate-love-frontend-main"
+          ],
+          "lastVerifiedAt": "2026-12-17T07:33:37.478Z"
+        },
+        {
+          "id": "compassionate-love-frontend-main:fact:Framework detected: Vite.",
+          "text": "Framework detected: Vite.",
+          "kind": "fact",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "compassionate-love-frontend-main/package.json"
+          },
+          "appliesTo": [
+            "compassionate-love-frontend-main"
+          ],
+          "lastVerifiedAt": "2026-12-17T07:33:37.478Z"
+        },
+        {
+          "id": "compassionate-love-frontend-main:command:npm run dev -> vite",
+          "text": "npm run dev -> vite",
+          "kind": "command",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "compassionate-love-frontend-main/package.json"
+          },
+          "appliesTo": [
+            "compassionate-love-frontend-main"
+          ],
+          "lastVerifiedAt": "2026-12-17T07:33:37.478Z"
+        },
+        {
+          "id": "compassionate-love-frontend-main:command:npm run build -> vite build",
+          "text": "npm run build -> vite build",
+          "kind": "command",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "compassionate-love-frontend-main/package.json"
+          },
+          "appliesTo": [
+            "compassionate-love-frontend-main"
+          ],
+          "lastVerifiedAt": "2026-12-17T07:33:37.478Z"
+        },
+        {
+          "id": "compassionate-love-frontend-main:command:npm run lint -> oxlint",
+          "text": "npm run lint -> oxlint",
+          "kind": "command",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "compassionate-love-frontend-main/package.json"
+          },
+          "appliesTo": [
+            "compassionate-love-frontend-main"
+          ],
+          "lastVerifiedAt": "2026-12-17T07:33:37.478Z"
+        },
+        {
+          "id": "compassionate-love-frontend-main:constraint:Vercel deployment config detected. Treat",
+          "text": "Vercel deployment config detected. Treat env vars as production unless documented otherwise.",
+          "kind": "constraint",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "compassionate-love-frontend-main/vercel.json"
+          },
+          "appliesTo": [
+            "compassionate-love-frontend-main"
+          ],
+          "lastVerifiedAt": "2026-12-17T07:33:37.478Z"
+        }
+      ]
+    }
+  ]
+}
