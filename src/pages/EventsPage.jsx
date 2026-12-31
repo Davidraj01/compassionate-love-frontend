@@ -4,6 +4,29 @@ import { Calendar, Clock, MapPin, CheckCircle, Heart } from 'lucide-react';
 import { PrayerModal } from '../components/PrayerModal';
 import { PageSEOSection } from '../components/PageSEOSection';
 
+const FASTING_PRAYER_POSTERS = [
+  {
+    src: '/fasting-prayer/fasting-prayer-27-11-2026.jpg',
+    alt: 'Friday Fasting Prayer Meeting poster - 27.11.2026 - Rev. S. P. Senthil Kumar',
+    caption: '27.11.2026 — Rev. S. P. Senthil Kumar',
+  },
+  {
+    src: '/fasting-prayer/fasting-prayer-04-12-2026.jpg',
+    alt: 'Friday Fasting Prayer Meeting poster - 04.12.2026 - Bro. P. Williams',
+    caption: '04.12.2026 — Bro. P. Williams',
+  },
+  {
+    src: '/fasting-prayer/fasting-prayer-04-12-2026-2.jpg',
+    alt: 'Friday Fasting Prayer Meeting poster - 04.12.2026 - Bro. P. Williams',
+    caption: '04.12.2026 — Bro. P. Williams',
+  },
+  {
+    src: '/fasting-prayer/fasting-prayer-11-12-2026.jpg',
+    alt: 'Friday Fasting Prayer Meeting poster - 11.12.2026 - Holy Spirit',
+    caption: '11.12.2026 — Special Message',
+  },
+];
+
 export const EventsPage = () => {
   const [events, setEvents] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -114,9 +137,9 @@ export const EventsPage = () => {
             </div>
 
             <div className="mission-card" style={{ textAlign: 'left' }}>
-              <span style={{ color: 'var(--gold-dark)', fontWeight: 600, fontSize: '0.85rem' }}>EVERY TUESDAY</span>
+              <span style={{ color: 'var(--gold-dark)', fontWeight: 600, fontSize: '0.85rem' }}>EVERY FRIDAY</span>
               <h3 style={{ margin: '0.5rem 0' }}>Fasting Prayer Meeting</h3>
-              <p style={{ fontSize: '0.95rem' }}>10:00 AM &mdash; 01:00 PM</p>
+              <p style={{ fontSize: '0.95rem' }}>06:40 PM &mdash; 08:10 PM</p>
               <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>Intercession for healing, deliverance, and families.</p>
             </div>
 
@@ -126,6 +149,39 @@ export const EventsPage = () => {
               <p style={{ fontSize: '0.95rem' }}>05:00 PM &mdash; 07:00 PM</p>
               <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>Scripture memorization, singing, and mentorship.</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Fasting Prayer Meeting Posters */}
+      <section className="section">
+        <div className="container">
+          <div className="section-header">
+            <span className="section-badge">Fasting Prayer Meeting</span>
+            <h2 className="section-title">Friday Fasting Prayer Posters</h2>
+            <p className="section-subtitle">Every Friday at 06:40 PM — Skiez Technologies India Pvt. Ltd., Santhinagar, Chengalpattu.</p>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.5rem' }}>
+            {FASTING_PRAYER_POSTERS.map((poster) => (
+              <a
+                key={poster.src}
+                href={poster.src}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ display: 'block', borderRadius: '12px', overflow: 'hidden', boxShadow: 'var(--shadow-md)', background: '#FFFFFF' }}
+              >
+                <img
+                  src={poster.src}
+                  alt={poster.alt}
+                  loading="lazy"
+                  style={{ display: 'block', width: '100%', height: 'auto' }}
+                />
+                <p style={{ fontSize: '0.85rem', textAlign: 'center', padding: '0.6rem 0.5rem', margin: 0, color: 'var(--text-muted)' }}>
+                  {poster.caption}
+                </p>
+              </a>
+            ))}
           </div>
         </div>
       </section>
