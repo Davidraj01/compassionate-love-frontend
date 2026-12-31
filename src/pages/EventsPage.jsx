@@ -7,17 +7,17 @@ import { PageSEOSection } from '../components/PageSEOSection';
 const FASTING_PRAYER_POSTERS = [
   {
     src: '/fasting-prayer/fasting-prayer-27-11-2026.jpg',
-    alt: 'Friday Fasting Prayer Meeting poster - 27.11.2026 - Rev. S. P. Senthil Kumar',
+    alt: 'Friday Prayer Fellowship poster - 27.11.2026 - Rev. S. P. Senthil Kumar',
     caption: '27.11.2026 — Rev. S. P. Senthil Kumar',
   },
   {
     src: '/fasting-prayer/fasting-prayer-04-12-2026.jpg',
-    alt: 'Friday Fasting Prayer Meeting poster - 04.12.2026 - Bro. P. Williams',
+    alt: 'Friday Prayer Fellowship poster - 04.12.2026 - Bro. P. Williams',
     caption: '04.12.2026 — Bro. P. Williams',
   },
   {
     src: '/fasting-prayer/fasting-prayer-11-12-2026.jpg',
-    alt: 'Friday Fasting Prayer Meeting poster - 11.12.2026 - Holy Spirit',
+    alt: 'Friday Prayer Fellowship poster - 11.12.2026 - Holy Spirit',
     caption: '11.12.2026 — Special Message',
   },
 ];
@@ -133,7 +133,7 @@ export const EventsPage = () => {
 
             <div className="mission-card" style={{ textAlign: 'left' }}>
               <span style={{ color: 'var(--gold-dark)', fontWeight: 600, fontSize: '0.85rem' }}>EVERY FRIDAY</span>
-              <h3 style={{ margin: '0.5rem 0' }}>Fasting Prayer Meeting</h3>
+              <h3 style={{ margin: '0.5rem 0' }}>Friday Prayer Fellowship</h3>
               <p style={{ fontSize: '0.95rem' }}>06:40 PM &mdash; 08:10 PM</p>
               <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>Intercession for healing, deliverance, and families.</p>
             </div>
@@ -148,12 +148,12 @@ export const EventsPage = () => {
         </div>
       </section>
 
-      {/* Fasting Prayer Meeting Posters */}
+      {/* Friday Prayer Fellowship Posters */}
       <section className="section">
         <div className="container">
           <div className="section-header">
-            <span className="section-badge">Fasting Prayer Meeting</span>
-            <h2 className="section-title">Friday Fasting Prayer Posters</h2>
+            <span className="section-badge">Friday Prayer Fellowship</span>
+            <h2 className="section-title">Friday Prayer Fellowship Posters</h2>
             <p className="section-subtitle">Every Friday at 06:40 PM — Skiez Technologies India Pvt. Ltd., Santhinagar, Chengalpattu.</p>
           </div>
 
