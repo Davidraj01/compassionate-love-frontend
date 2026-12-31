@@ -16,11 +16,6 @@ const FASTING_PRAYER_POSTERS = [
     caption: '04.12.2026 — Bro. P. Williams',
   },
   {
-    src: '/fasting-prayer/fasting-prayer-04-12-2026-2.jpg',
-    alt: 'Friday Fasting Prayer Meeting poster - 04.12.2026 - Bro. P. Williams',
-    caption: '04.12.2026 — Bro. P. Williams',
-  },
-  {
     src: '/fasting-prayer/fasting-prayer-11-12-2026.jpg',
     alt: 'Friday Fasting Prayer Meeting poster - 11.12.2026 - Holy Spirit',
     caption: '11.12.2026 — Special Message',
